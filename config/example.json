@@ -1,0 +1,6 @@
+{
+  "datasets": [
+    {"id":"raw-web","license":"CC-BY-SA-4.0","source":"crawl-2025","personal":true,"consent":"opt-in","parent":null,"hash":"aaa111"},
+    {"id":"clean-corpus","license":"MIT","source":"filter","personal":false,"consent":null,"parent":"raw-web","hash":"bbb222"}
+  ]
+}
