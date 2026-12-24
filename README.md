@@ -10,10 +10,23 @@ License compatibility is a conservative explicit matrix, not a legal opinion. / 
 
 ```bash
 cd dataproof
-python -m pip install -e .
+python -m pip install "dataproof @ git+https://github.com/xuange-hu/dataproof@v1"
 python -m dataproof --manifest config/example.json
 python -m dataproof --manifest config/example.json --format json
 python -m dataproof --manifest config/example.json --fail-on critical
+```
+
+第一条命令输出：
+
+```text
+dataproof report
+  datasets    : 2
+  findings    : 1
+  order       : raw-web, clean-corpus
+  proof       : a787a95821a06ff24928617d248b097a95b450299d940837416daab80d2ad1da
+  [critical] DP001 example.json:4 license conflict
+             evidence: id=clean-corpus license=MIT parent=raw-web parent_license=CC-BY-SA-4.0
+  note: license matrix is a conservative subset; legal review is still required
 ```
 
 ## 输出
